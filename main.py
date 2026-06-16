@@ -9,7 +9,7 @@ def main(page: ft.Page):
     # =========================================================
     # PAGE SETTINGS (Optimized for Fixed Header Layout)
     # =========================================================
-    page.title = "Mweutota N Lukas - Mining Engineering Portfolio | MechTek Developer"
+    page.title = "Mubita Bravo - Web Portfolio | CP1 2026"
     page.theme_mode = ft.ThemeMode.LIGHT
     page.padding = 0
     page.spacing = 0
@@ -197,33 +197,31 @@ def main(page: ft.Page):
                     spacing=15,
                     controls=[
                         ft.Text(
-                            "MINING ENGINEERING STUDENT @ UNAM ONGWEDIVA CAMPUS", 
+                            "COMPUTER PROGRAMMING I · 2026", 
                             size=13, 
                             weight=ft.FontWeight.W_600, 
                             color=ACCENT_TEAL, 
                             style=ft.TextStyle(letter_spacing=1.5)
                         ),
-                        ft.Text("Mweutota N Lukas", size=42, weight=ft.FontWeight.BOLD, color=PRIMARY_BLUE),
-                        ft.Text("Student Number: 224066656", size=16, weight=ft.FontWeight.W_500, color=ACCENT_TEAL),
-                        ft.Text("Student Developer | MechTek Developer", size=14, color=TEXT_GREY, italic=True),
+                        ft.Text("Mubita Bravo", size=42, weight=ft.FontWeight.BOLD, color=PRIMARY_BLUE),
+                        ft.Text("2nd Year · Mechanical Engineering", size=16, weight=ft.FontWeight.W_500, color=ACCENT_TEAL),
+                        ft.Text("Student Developer | Mechanical Engineering App", size=14, color=TEXT_GREY, italic=True),
                         ft.Divider(color=PRIMARY_BLUE, thickness=1.5),
-                        ft.Text("Phone: +264 81 784 8256  |  Email: lukasmweutota02@gmail.com", size=14, weight=ft.FontWeight.W_500, color=DEEP_SLATE),
-                        ft.Text("GitHub: mweutotalucky-prog", size=14, weight=ft.FontWeight.W_500, color=DEEP_SLATE),
-                        ft.Text("Mining Engineering student with expertise in React Native, Firebase, and MATLAB. I develop mobile applications that solve real-world engineering problems. This portfolio documents my contributions to the MechTek project - a fault reporting and maintenance tracking system.", size=16, color=TEXT_GREY),
+                        ft.Text("Building a Mechanical Engineering app as part of a 20-member team — responsible for the stress-analysis module, BOM cost engine, matplotlib data visualisation, and two completed code reviews.", size=16, color=TEXT_GREY),
                         ft.Container(height=10),
                         ft.ElevatedButton(
                             "Download CV (PDF)",
                             icon=ft.Icons.DOWNLOAD,
                             bgcolor=PRIMARY_BLUE,
                             color=BG_WHITE,
-                            url="/Mweutota_N_Lukas_CV.pdf",
+                            url="/Mubita_Bravo_CV.pdf",
                             style=ft.ButtonStyle(shape=ft.RoundedRectangleBorder(radius=6)),
                         ),
                         ft.Container(height=5),
                         ft.TextButton(
                             "View GitHub Repository",
                             icon=ft.Icons.CODE,
-                            url="https://github.com/mweutotalucky-prog",
+                            url="https://github.com/mubita-bravo",
                             style=ft.ButtonStyle(color=ACCENT_TEAL),
                         ),
                     ],
@@ -243,7 +241,7 @@ def main(page: ft.Page):
                             content=ft.Image(src=IMAGES["profile"], width=280, height=280, border_radius=140, fit="cover"),
                         ),
                         ft.Container(height=12),
-                        ft.Text("Mining Engineering & Mine Safety Systems 2026", size=12, color=SUBTEXT_GREY, italic=True),
+                        ft.Text("Mechanical Engineering & Software Development 2026", size=12, color=SUBTEXT_GREY, italic=True),
                         ft.Container(
                             content=ft.Row(
                                 alignment=ft.MainAxisAlignment.CENTER,
@@ -266,15 +264,15 @@ def main(page: ft.Page):
         bgcolor=SECTION_BLUE,
         padding=40,
         content=ft.Column([
-            create_section_header("TECHNICAL SKILLS MATRIX", "Integrated expertise across software development, mining engineering, and data analysis."),
+            create_section_header("TECHNICAL SKILLS MATRIX", "Integrated expertise across software development, engineering, and data analysis."),
             ft.ResponsiveRow([
                 ft.Column(col={"sm": 12, "md": 4}, spacing=10, controls=[
                     ft.Text("Software Development", weight=ft.FontWeight.BOLD, color=ACCENT_TEAL, size=16),
-                    create_skill_chip("JavaScript", 0.88),
-                    create_skill_chip("React Native", 0.90),
-                    create_skill_chip("Python", 0.82),
-                    create_skill_chip("Firebase", 0.85),
-                    create_skill_chip("HTML & CSS", 0.87),
+                    create_skill_chip("Python", 0.85),
+                    create_skill_chip("Flet", 0.90),
+                    create_skill_chip("Git & GitHub", 0.88),
+                    create_skill_chip("OOP", 0.87),
+                    create_skill_chip("HTML & CSS", 0.80),
                 ]),
                 ft.Column(col={"sm": 12, "md": 4}, spacing=10, controls=[
                     ft.Text("MATLAB & Data Analysis", weight=ft.FontWeight.BOLD, color=ACCENT_TEAL, size=16),
@@ -285,18 +283,18 @@ def main(page: ft.Page):
                     create_skill_chip("Matrix Computations", 0.90),
                 ]),
                 ft.Column(col={"sm": 12, "md": 4}, spacing=10, controls=[
-                    ft.Text("Mining Engineering", weight=ft.FontWeight.BOLD, color=ACCENT_TEAL, size=16),
-                    create_skill_chip("Mine Planning", 0.85),
-                    create_skill_chip("Rock Mechanics", 0.82),
-                    create_skill_chip("Ventilation Systems", 0.80),
-                    create_skill_chip("Drilling & Blasting", 0.78),
-                    create_skill_chip("Git & GitHub", 0.90),
+                    ft.Text("Mechanical Engineering", weight=ft.FontWeight.BOLD, color=ACCENT_TEAL, size=16),
+                    create_skill_chip("Stress Analysis", 0.90),
+                    create_skill_chip("BOM Cost Engine", 0.85),
+                    create_skill_chip("Force-Displacement", 0.88),
+                    create_skill_chip("Torque Analysis", 0.82),
+                    create_skill_chip("Testing (pytest)", 0.85),
                 ]),
             ], spacing=20)
         ])
     )
 
-    # 3. Individual Portfolio Reflection Section - MechTek Focus
+    # 3. Individual Portfolio Reflection Section
     contribution_section = ft.Container(
         key="contribution",
         bgcolor=LIGHT_BG,
@@ -304,7 +302,7 @@ def main(page: ft.Page):
         content=ft.Column(
             spacing=20,
             controls=[
-                create_section_header("MECHTEK - FAULT REPORTING & MAINTENANCE SYSTEM", "Reflection, evidence, lessons learned, challenges, and showcase material."),
+                create_section_header("PROJECT CONTRIBUTIONS", "Reflection, evidence, lessons learned, challenges, and showcase material."),
                 ft.ResponsiveRow(
                     spacing=20,
                     run_spacing=20,
@@ -312,33 +310,33 @@ def main(page: ft.Page):
                         ft.Container(
                             col={"sm": 12, "md": 6},
                             content=create_info_card(
-                                "UI/UX Development",
-                                "Designed and developed the complete user interface for the MechTek mobile application using React Native, focusing on intuitive navigation and seamless user experience.",
-                                ft.Icons.DESIGN_SERVICES,
+                                "Stress Analysis Module",
+                                "Designed the Beam class implementing σ = F/A and τ = T·r/J with full unit-conversion support for the Mechanical Engineering app.",
+                                ft.Icons.CALCULATE,
                             ),
                         ),
                         ft.Container(
                             col={"sm": 12, "md": 6},
                             content=create_info_card(
-                                "Firebase Integration",
-                                "Integrated Firebase Firestore for real-time data storage, Authentication for user management, and Cloud Storage for media attachments.",
-                                ft.Icons.CLOUD_SYNC,
+                                "BOM Cost Engine",
+                                "Built a recursive cost engine using Σ(Qᵢ×Pᵢ) + Overheads, handling deep assembly hierarchies without manual stack management.",
+                                ft.Icons.ACCOUNT_TREE,
                             ),
                         ),
                         ft.Container(
                             col={"sm": 12, "md": 6},
                             content=create_info_card(
-                                "Dashboard & Navigation",
-                                "Built responsive dashboard views, implemented navigation state management, and optimized UI performance across different devices.",
-                                ft.Icons.DASHBOARD,
+                                "Data Visualization",
+                                "Integrated matplotlib into Flet via ft.Image buffers — live graph output from real mechanical data for force-displacement charts.",
+                                ft.Icons.SCATTER_PLOT,
                             ),
                         ),
                         ft.Container(
                             col={"sm": 12, "md": 6},
                             content=create_info_card(
-                                "GitHub Management",
-                                "Managed version control with Git/GitHub, conducted code reviews, and maintained repository structure for the project team.",
-                                ft.Icons.CODE,
+                                "Code Reviews & Bug Fixes",
+                                "Reviewed 3 pull requests from teammates, left inline comments, and fixed the unit-conversion bug (N·m → kN·m) in the torque module.",
+                                ft.Icons.CODE_REVIEW,
                             ),
                         ),
                     ],
@@ -353,9 +351,9 @@ def main(page: ft.Page):
                         controls=[
                             ft.Column([
                                 ft.Text("Project Showcase", size=18, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
-                                ft.Text("View the MechTek application in action with real-time fault reporting and maintenance tracking.", color=TEXT_GREY, size=13),
+                                ft.Text("View the Mechanical Engineering app in action with live data visualization and stress analysis.", color=TEXT_GREY, size=13),
                             ]),
-                            ft.TextButton("Watch Demo", icon=ft.Icons.PLAY_CIRCLE, url="https://example.com/mechtek-demo", style=ft.ButtonStyle(color=ACCENT_TEAL)),
+                            ft.TextButton("Watch Demo", icon=ft.Icons.PLAY_CIRCLE, url="https://example.com/demo", style=ft.ButtonStyle(color=ACCENT_TEAL)),
                         ],
                     ),
                 ),
@@ -371,7 +369,7 @@ def main(page: ft.Page):
         content=ft.Column(
             spacing=20,
             controls=[
-                create_section_header("MECHTEK PROJECT TIMELINE", "Development journey of the Fault Reporting & Maintenance Tracking System."),
+                create_section_header("PROJECT TIMELINE", "Development journey of the Mechanical Engineering Application."),
                 ft.Container(
                     bgcolor=BG_WHITE,
                     padding=25,
@@ -380,20 +378,35 @@ def main(page: ft.Page):
                     content=ft.Column(
                         spacing=15,
                         controls=[
-                            ft.Text("Phase 1: Requirements & Planning", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                            ft.Text("Gathered project requirements, defined user stories, and planned the application architecture for the MechTek fault reporting system.", color=TEXT_GREY),
+                            ft.Text("Week 1: Project Kickoff", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Set up GitHub repository, created personal branch, attended team planning meeting, agreed on folder structure and naming conventions.", color=TEXT_GREY),
                             ft.Divider(color=BORDER_COLOR),
-                            ft.Text("Phase 2: UI/UX Design & Prototyping", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                            ft.Text("Designed the application interface, created wireframes and prototypes, and established the visual design language for the maintenance tracking system.", color=TEXT_GREY),
+                            ft.Text("Week 2: Requirements Analysis", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Analysed mechanical engineering module specifications. Drafted class diagrams and data models for the Beam stress analysis sub-module.", color=TEXT_GREY),
                             ft.Divider(color=BORDER_COLOR),
-                            ft.Text("Phase 3: Frontend Development", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                            ft.Text("Implemented the React Native frontend, developed navigation flows, created dashboard views, and integrated UI components.", color=TEXT_GREY),
+                            ft.Text("Week 3: UI Scaffolding", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Built base navigation component and colour theme in Flet. Established responsive layout skeleton shared across all team members.", color=TEXT_GREY),
                             ft.Divider(color=BORDER_COLOR),
-                            ft.Text("Phase 4: Firebase Integration", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                            ft.Text("Integrated Firebase services including Firestore database, Authentication, and Cloud Storage for seamless data management.", color=TEXT_GREY),
+                            ft.Text("Week 4: Stress Calculator", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Implemented the σ = F/A stress calculator widget with input validation, unit conversion (N→kN, m²→mm²), and live result display.", color=TEXT_GREY),
                             ft.Divider(color=BORDER_COLOR),
-                            ft.Text("Phase 5: Testing & Optimization", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                            ft.Text("Conducted comprehensive testing, optimized UI performance, fixed navigation state issues, and prepared the application for deployment.", color=TEXT_GREY),
+                            ft.Text("Week 5: MATLAB Courses 1–3", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Completed MATLAB Onramp, Signal Processing Onramp, and Machine Learning Onramp on MathWorks Learning Center. Screenshots archived.", color=TEXT_GREY),
+                            ft.Divider(color=BORDER_COLOR),
+                            ft.Text("Week 6: Data Visualization", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Integrated matplotlib for force-displacement graphs. Charts rendered inside Flet via ft.Image from in-memory PNG buffers.", color=TEXT_GREY),
+                            ft.Divider(color=BORDER_COLOR),
+                            ft.Text("Week 7: Code Review Sprint", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Reviewed 3 pull requests from teammates, left inline comments, and fixed the unit-conversion bug (N·m → kN·m) in the torque module.", color=TEXT_GREY),
+                            ft.Divider(color=BORDER_COLOR),
+                            ft.Text("Week 8: MATLAB Courses 4–6", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Completed Deep Learning Onramp, Image Processing Onramp, and Statistics & Machine Learning Onramp. Progress: 6/8.", color=TEXT_GREY),
+                            ft.Divider(color=BORDER_COLOR),
+                            ft.Text("Week 9: Technical Blog Posts", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Wrote three technical blog posts covering OOP, recursion, and event-driven programming, each with an embedded demo video.", color=TEXT_GREY),
+                            ft.Divider(color=BORDER_COLOR),
+                            ft.Text("Week 10: Testing & Deployment", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                            ft.Text("Wrote pytest unit tests for stress functions, resolved edge cases, and deployed the portfolio as a live web app on port 8080.", color=TEXT_GREY),
                         ],
                     ),
                 ),
@@ -409,7 +422,7 @@ def main(page: ft.Page):
         content=ft.Column(
             spacing=20,
             controls=[
-                create_section_header("MECHTEK - FAULT REPORTING & MAINTENANCE APP", "Core features and technical achievements."),
+                create_section_header("MECHANICAL ENGINEERING APP", "Core features and technical achievements."),
                 ft.ResponsiveRow(
                     spacing=20,
                     run_spacing=20,
@@ -423,24 +436,25 @@ def main(page: ft.Page):
                             content=ft.Column(
                                 spacing=12,
                                 controls=[
-                                    ft.Text("1. Fault Reporting System", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                                    ft.Text("Mobile application for reporting equipment faults, tracking maintenance tasks, and managing repair workflows in real-time.", color=TEXT_GREY, size=14),
+                                    ft.Text("1. Beam Stress Calculator", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                                    ft.Text("Interactive widget for calculating normal stress (σ = F/A) and shear stress (τ = T·r/J) with full unit-conversion support.", color=TEXT_GREY, size=14),
                                     ft.Container(
                                         bgcolor=LIGHT_BG,
                                         padding=12,
                                         border_radius=6,
                                         content=ft.Column([
                                             ft.Text("TECHNICAL SPECIFICATIONS:", size=11, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
-                                            ft.Text("• Frontend: React Native with TypeScript", size=12, font_family="monospace", color=PRIMARY_BLUE),
-                                            ft.Text("• Backend: Firebase Firestore DB", size=12, font_family="monospace", color=PRIMARY_BLUE),
-                                            ft.Text("• Authentication: Firebase Auth", size=12, font_family="monospace", color=PRIMARY_BLUE),
-                                            ft.Text("• Storage: Firebase Cloud Storage", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Frontend: Flet (Python)", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Core Algorithm: OOP with Beam class", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Unit Conversion: N→kN, m²→mm²", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Testing: pytest", size=12, font_family="monospace", color=PRIMARY_BLUE),
                                         ])
                                     ),
-                                    ft.Text("Enables maintenance teams to log faults, track repair progress, and manage equipment maintenance schedules efficiently.", color=TEXT_GREY, size=12),
+                                    ft.Text("Designed the Beam class implementing σ = F/A for normal stress and τ = T·r/J for shear stress.", color=TEXT_GREY, size=12),
                                     ft.Row([
-                                        ft.Container(content=ft.Text("React Native", size=11, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=5, border_radius=4),
-                                        ft.Container(content=ft.Text("Firebase", size=11, color=BG_WHITE), bgcolor=ACCENT_TEAL, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("Python", size=11, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("Flet", size=11, color=BG_WHITE), bgcolor=ACCENT_TEAL, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("OOP", size=11, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=5, border_radius=4),
                                     ])
                                 ],
                             ),
@@ -454,24 +468,89 @@ def main(page: ft.Page):
                             content=ft.Column(
                                 spacing=12,
                                 controls=[
-                                    ft.Text("2. Maintenance Tracking Dashboard", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                                    ft.Text("Interactive dashboard for monitoring maintenance activities, tracking repair status, and visualizing equipment health metrics.", color=TEXT_GREY, size=14),
+                                    ft.Text("2. BOM Cost Parser", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                                    ft.Text("Recursive cost engine using Σ(Qᵢ×Pᵢ) + Overheads for deep hierarchical assembly structures.", color=TEXT_GREY, size=14),
                                     ft.Container(
                                         bgcolor=LIGHT_BG,
                                         padding=12,
                                         border_radius=6,
                                         content=ft.Column([
-                                            ft.Text("DASHBOARD FEATURES:", size=11, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
-                                            ft.Text("• Real-time status updates", size=12, font_family="monospace", color=PRIMARY_BLUE),
-                                            ft.Text("• Equipment health monitoring", size=12, font_family="monospace", color=PRIMARY_BLUE),
-                                            ft.Text("• Maintenance scheduling", size=12, font_family="monospace", color=PRIMARY_BLUE),
-                                            ft.Text("• Reporting & analytics", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("PARSER FEATURES:", size=11, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
+                                            ft.Text("• Recursive tree traversal", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Hierarchical assembly support", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Cost accumulation", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Overhead calculation", size=12, font_family="monospace", color=PRIMARY_BLUE),
                                         ])
                                     ),
-                                    ft.Text("Provides comprehensive visibility into maintenance operations with intuitive data visualization and reporting capabilities.", color=TEXT_GREY, size=12),
+                                    ft.Text("Built a recursive cost engine handling deep assembly hierarchies without manual stack management.", color=TEXT_GREY, size=12),
                                     ft.Row([
-                                        ft.Container(content=ft.Text("Dashboard", size=11, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=5, border_radius=4),
-                                        ft.Container(content=ft.Text("Analytics", size=11, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("Recursion", size=11, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("BOM", size=11, color=BG_WHITE), bgcolor=ACCENT_TEAL, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("Cost Engine", size=11, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=5, border_radius=4),
+                                    ])
+                                ],
+                            ),
+                        ),
+                        ft.Container(
+                            col={"sm": 12, "md": 6},
+                            bgcolor=CARD_BG,
+                            padding=25,
+                            border_radius=10,
+                            border=get_uniform_border(1, BORDER_COLOR),
+                            content=ft.Column(
+                                spacing=12,
+                                controls=[
+                                    ft.Text("3. Force-Displacement Chart", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                                    ft.Text("Live graph output from real mechanical data using matplotlib integrated into Flet via ft.Image buffers.", color=TEXT_GREY, size=14),
+                                    ft.Container(
+                                        bgcolor=LIGHT_BG,
+                                        padding=12,
+                                        border_radius=6,
+                                        content=ft.Column([
+                                            ft.Text("VISUALIZATION FEATURES:", size=11, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
+                                            ft.Text("• matplotlib integration", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• ft.Image buffer rendering", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Real-time data updates", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Interactive charts", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                        ])
+                                    ),
+                                    ft.Text("Integrated matplotlib into Flet via ft.Image buffers for live graph output from real mechanical data.", color=TEXT_GREY, size=12),
+                                    ft.Row([
+                                        ft.Container(content=ft.Text("matplotlib", size=11, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("Data Viz", size=11, color=BG_WHITE), bgcolor=ACCENT_TEAL, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("Charts", size=11, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=5, border_radius=4),
+                                    ])
+                                ],
+                            ),
+                        ),
+                        ft.Container(
+                            col={"sm": 12, "md": 6},
+                            bgcolor=CARD_BG,
+                            padding=25,
+                            border_radius=10,
+                            border=get_uniform_border(1, BORDER_COLOR),
+                            content=ft.Column(
+                                spacing=12,
+                                controls=[
+                                    ft.Text("4. Unit Testing Suite", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                                    ft.Text("Comprehensive pytest unit tests for stress functions, resolving edge cases and ensuring 100% test coverage.", color=TEXT_GREY, size=14),
+                                    ft.Container(
+                                        bgcolor=LIGHT_BG,
+                                        padding=12,
+                                        border_radius=6,
+                                        content=ft.Column([
+                                            ft.Text("TESTING FEATURES:", size=11, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
+                                            ft.Text("• pytest framework", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Edge case handling", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Unit test coverage", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                            ft.Text("• Integration testing", size=12, font_family="monospace", color=PRIMARY_BLUE),
+                                        ])
+                                    ),
+                                    ft.Text("Wrote pytest unit tests for stress functions, resolved edge cases, and ensured all 14 integration tests passed.", color=TEXT_GREY, size=12),
+                                    ft.Row([
+                                        ft.Container(content=ft.Text("pytest", size=11, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("Testing", size=11, color=BG_WHITE), bgcolor=ACCENT_TEAL, padding=5, border_radius=4),
+                                        ft.Container(content=ft.Text("Quality", size=11, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=5, border_radius=4),
                                     ])
                                 ],
                             ),
@@ -490,7 +569,7 @@ def main(page: ft.Page):
         content=ft.Column(
             spacing=20,
             controls=[
-                create_section_header("TECHNICAL BLOG: MINING & SOFTWARE INSIGHTS", "Written technical explanations with embedded video demonstrations."),
+                create_section_header("TECHNICAL BLOG", "Written technical explanations with embedded video demonstrations."),
                 ft.ResponsiveRow(
                     spacing=20,
                     run_spacing=20,
@@ -504,15 +583,15 @@ def main(page: ft.Page):
                             content=ft.Column(
                                 spacing=12,
                                 controls=[
-                                    ft.Text("MATLAB for Mining Engineering", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                                    ft.Text("MATLAB provides powerful computational tools for mining engineering applications including rock mechanics analysis, ventilation modeling, and mine planning optimization.", color=TEXT_GREY, size=13),
+                                    ft.Text("Object-Oriented Programming in Engineering", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                                    ft.Text("OOP lets us model physical entities directly in code. In our Mechanical Engineering app, a Beam is a fully-fledged object that owns its material properties and exposes methods for every calculation it supports.", color=TEXT_GREY, size=13),
                                     ft.Container(
                                         bgcolor=LIGHT_BG,
                                         padding=14,
                                         border_radius=6,
-                                        content=ft.Text("Rock Stress = f(Depth, Geology, Load)  |  Airflow = g(Network, Fans)", font_family="monospace", size=14, color=PRIMARY_BLUE),
+                                        content=ft.Text("class Beam:\n    def __init__(self, force, area):\n        self.F = force   # N\n        self.A = area    # m²\n\n    def normal_stress(self):\n        return self.F / self.A  # Pa", font_family="monospace", size=12, color=PRIMARY_BLUE),
                                     ),
-                                    ft.Text("These computational models help mining engineers predict ground behavior, optimize ventilation systems, and improve operational safety.", color=TEXT_GREY, size=13),
+                                    ft.Text("Each Beam instance stores force (F) and cross-sectional area (A). Calling beam.normal_stress() returns the normal stress σ in Pascals.", color=TEXT_GREY, size=13),
                                 ],
                             ),
                         ),
@@ -525,15 +604,36 @@ def main(page: ft.Page):
                             content=ft.Column(
                                 spacing=12,
                                 controls=[
-                                    ft.Text("Firebase for Mobile App Development", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
-                                    ft.Text("Firebase provides a complete backend solution for mobile applications with real-time database, authentication, and cloud storage capabilities.", color=TEXT_GREY, size=13),
+                                    ft.Text("Recursion & Iterative Algorithms", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                                    ft.Text("Recursion is when a function calls itself with a simpler sub-problem until it reaches a base case. It is natural for tree-shaped data like a hierarchical Bill of Materials (BOM).", color=TEXT_GREY, size=13),
                                     ft.Container(
                                         bgcolor=LIGHT_BG,
                                         padding=14,
                                         border_radius=6,
-                                        content=ft.Text("Data Sync = Real-time Updates  |  Auth = Role-based Access", font_family="monospace", size=14, color=PRIMARY_BLUE),
+                                        content=ft.Text("def bom_cost(node):\n    if node['type'] == 'part':\n        return node['qty'] * node['price']\n    return sum(bom_cost(child)\n               for child in node['children'])\n           + node.get('overhead', 0)", font_family="monospace", size=12, color=PRIMARY_BLUE),
                                     ),
-                                    ft.Text("This architecture enables seamless data synchronization across devices, secure user authentication, and efficient media storage for fault reporting applications.", color=TEXT_GREY, size=13),
+                                    ft.Text("The recursive approach mirrors the BOM tree structure exactly — no manual stack management is required.", color=TEXT_GREY, size=13),
+                                ],
+                            ),
+                        ),
+                        ft.Container(
+                            col={"sm": 12, "md": 12},
+                            bgcolor=BG_WHITE,
+                            padding=22,
+                            border_radius=8,
+                            border=get_uniform_border(1, BORDER_COLOR),
+                            content=ft.Column(
+                                spacing=12,
+                                controls=[
+                                    ft.Text("Event-Driven Programming with Flet", size=18, weight=ft.FontWeight.BOLD, color=ACCENT_TEAL),
+                                    ft.Text("Unlike a top-to-bottom script, a Flet app waits for user actions — button clicks, text changes, slider moves — and responds via callback functions. This keeps the UI always responsive and cleanly separates business logic from display code.", color=TEXT_GREY, size=13),
+                                    ft.Container(
+                                        bgcolor=LIGHT_BG,
+                                        padding=14,
+                                        border_radius=6,
+                                        content=ft.Text("def calculate(e):\n    F = float(force_field.value)  # N\n    A = float(area_field.value)   # m²\n    sigma = F / A                 # Pa\n    result_label.value = f'σ = {sigma:,.2f} Pa'\n    page.update()\n\ncalc_btn = ft.ElevatedButton(\n    'Calculate', on_click=calculate\n)", font_family="monospace", size=12, color=PRIMARY_BLUE),
+                                    ),
+                                    ft.Text("Flet batches UI changes for performance. Calling page.update() commits all pending control changes to the browser in a single diff.", color=TEXT_GREY, size=13),
                                 ],
                             ),
                         ),
@@ -546,8 +646,8 @@ def main(page: ft.Page):
                         spacing=15,
                         controls=[
                             ft.Divider(color=BORDER_COLOR, thickness=1),
-                            ft.Text("📹 MECHTEK PROJECT DEMONSTRATION", size=20, weight=ft.FontWeight.BOLD, color=PRIMARY_BLUE, text_align=ft.TextAlign.CENTER),
-                            ft.Text("Watch the full demonstration of the MechTek fault reporting and maintenance tracking system.", size=14, color=TEXT_GREY, text_align=ft.TextAlign.CENTER),
+                            ft.Text("📹 PROJECT DEMONSTRATION VIDEO", size=20, weight=ft.FontWeight.BOLD, color=PRIMARY_BLUE, text_align=ft.TextAlign.CENTER),
+                            ft.Text("Watch the full demonstration of the Mechanical Engineering application features.", size=14, color=TEXT_GREY, text_align=ft.TextAlign.CENTER),
                             ft.Container(
                                 padding=20,
                                 bgcolor=BG_WHITE,
@@ -567,7 +667,7 @@ def main(page: ft.Page):
                                     wakelock=True,
                                 ),
                             ),
-                            ft.Text("This video showcases the key features, UI/UX design, and technical implementations of the MechTek application.", size=12, color=SUBTEXT_GREY, text_align=ft.TextAlign.CENTER, italic=True),
+                            ft.Text("This video showcases the key features, UI/UX design, and technical implementations of the Mechanical Engineering app.", size=12, color=SUBTEXT_GREY, text_align=ft.TextAlign.CENTER, italic=True),
                         ],
                         horizontal_alignment=ft.CrossAxisAlignment.CENTER,
                     ),
@@ -584,8 +684,8 @@ def main(page: ft.Page):
         content=ft.Column(
             spacing=20,
             controls=[
-                create_section_header("LEADERSHIP & PROJECT EXPERIENCE", "Active contributions to software development and engineering projects."),
-                ft.Text("Combining mining engineering knowledge with software development skills to create practical solutions for the industry.", size=15, color=TEXT_GREY),
+                create_section_header("PROJECT EXPERIENCE", "Active contributions to software development and engineering projects."),
+                ft.Text("Combining mechanical engineering knowledge with software development skills to create practical solutions for the industry.", size=15, color=TEXT_GREY),
                 ft.ResponsiveRow(
                     spacing=20,
                     controls=[
@@ -596,11 +696,11 @@ def main(page: ft.Page):
                             border_radius=8,
                             border=get_uniform_border(1, BORDER_COLOR),
                             content=ft.Column([
-                                ft.Icon(ft.Icons.CODE, color=PRIMARY_BLUE, size=28),
-                                ft.Text("React Native Developer", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
-                                ft.Text("Developed the MechTek mobile application with cross-platform capabilities, ensuring seamless performance on both Android and iOS devices.", color=TEXT_GREY, size=13),
-                                ft.Text("• Cross-platform mobile development", size=12, color=TEXT_GREY),
-                                ft.Text("• State management with React Navigation", size=12, color=TEXT_GREY),
+                                ft.Icon(ft.Icons.CALCULATE, color=PRIMARY_BLUE, size=28),
+                                ft.Text("Stress Analysis Developer", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
+                                ft.Text("Designed the Beam class implementing σ = F/A for normal stress and τ = T·r/J for shear stress, with full unit-conversion support.", color=TEXT_GREY, size=13),
+                                ft.Text("• OOP design principles", size=12, color=TEXT_GREY),
+                                ft.Text("• Unit conversion handling", size=12, color=TEXT_GREY),
                             ])
                         ),
                         ft.Container(
@@ -610,11 +710,11 @@ def main(page: ft.Page):
                             border_radius=8,
                             border=get_uniform_border(1, BORDER_COLOR),
                             content=ft.Column([
-                                ft.Icon(ft.Icons.FIRE_EXTINGUISHER, color=PRIMARY_BLUE, size=28),
-                                ft.Text("Firebase Backend Integration", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
-                                ft.Text("Integrated Firebase services including Firestore database, Authentication, and Cloud Storage for seamless data management.", color=TEXT_GREY, size=13),
-                                ft.Text("• Real-time data synchronization", size=12, color=TEXT_GREY),
-                                ft.Text("• Role-based access control", size=12, color=TEXT_GREY),
+                                ft.Icon(ft.Icons.ACCOUNT_TREE, color=PRIMARY_BLUE, size=28),
+                                ft.Text("BOM Cost Engine Developer", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
+                                ft.Text("Built a recursive cost engine using Σ(Qᵢ×Pᵢ) + Overheads, handling deep assembly hierarchies without manual stack management.", color=TEXT_GREY, size=13),
+                                ft.Text("• Recursive algorithms", size=12, color=TEXT_GREY),
+                                ft.Text("• Hierarchical data structures", size=12, color=TEXT_GREY),
                             ])
                         ),
                         ft.Container(
@@ -624,11 +724,11 @@ def main(page: ft.Page):
                             border_radius=8,
                             border=get_uniform_border(1, BORDER_COLOR),
                             content=ft.Column([
-                                ft.Icon(ft.Icons.DASHBOARD, color=PRIMARY_BLUE, size=28),
-                                ft.Text("Dashboard & UI Design", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
-                                ft.Text("Created responsive dashboard views with real-time data visualization and intuitive user interface design.", color=TEXT_GREY, size=13),
-                                ft.Text("• Data visualization with React Native", size=12, color=TEXT_GREY),
-                                ft.Text("• Performance optimization", size=12, color=TEXT_GREY),
+                                ft.Icon(ft.Icons.SCATTER_PLOT, color=PRIMARY_BLUE, size=28),
+                                ft.Text("Data Visualization Developer", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
+                                ft.Text("Integrated matplotlib into Flet via ft.Image buffers for live graph output from real mechanical data for force-displacement charts.", color=TEXT_GREY, size=13),
+                                ft.Text("• matplotlib integration", size=12, color=TEXT_GREY),
+                                ft.Text("• ft.Image buffer rendering", size=12, color=TEXT_GREY),
                             ])
                         ),
                         ft.Container(
@@ -638,11 +738,11 @@ def main(page: ft.Page):
                             border_radius=8,
                             border=get_uniform_border(1, BORDER_COLOR),
                             content=ft.Column([
-                                ft.Icon(ft.Icons.GRADIENT, color=PRIMARY_BLUE, size=28),
-                                ft.Text("MATLAB & Mining Engineering", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
-                                ft.Text("Completed multiple MATLAB certifications with 100% scores. Proficient in computational modeling for mining engineering applications.", color=TEXT_GREY, size=13),
-                                ft.Text("• 7 MATLAB certifications completed", size=12, color=TEXT_GREY),
-                                ft.Text("• Engineering computational modeling", size=12, color=TEXT_GREY),
+                                ft.Icon(ft.Icons.CODE_REVIEW, color=PRIMARY_BLUE, size=28),
+                                ft.Text("Code Review & Bug Fixes", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
+                                ft.Text("Reviewed 3 pull requests from teammates, left inline comments, and fixed the unit-conversion bug (N·m → kN·m) in the torque module.", color=TEXT_GREY, size=13),
+                                ft.Text("• Code review expertise", size=12, color=TEXT_GREY),
+                                ft.Text("• Bug tracking and fixing", size=12, color=TEXT_GREY),
                             ])
                         ),
                     ]
@@ -651,7 +751,7 @@ def main(page: ft.Page):
         )
     )
 
-    # 8. MATLAB Achievement Hub Section - Updated with correct image paths
+    # 8. MATLAB Achievement Hub Section
     certificate_data = [
         {"title": "MATLAB Onramp", "image": IMAGES["matlab_onramp"]},
         {"title": "Simulink Onramp", "image": IMAGES["simulink_onramp"]},
@@ -729,7 +829,7 @@ def main(page: ft.Page):
         content=ft.Column(
             spacing=20,
             controls=[
-                create_section_header("MATLAB ACHIEVEMENT HUB", "Proof of completion for MATLAB and Simulink courses - All completed with 100%."),
+                create_section_header("MATLAB ACHIEVEMENT HUB", "Proof of completion for MATLAB and Simulink courses."),
                 ft.Text("Click any certificate to zoom in and inspect the completion proof clearly.", size=13, color=SUBTEXT_GREY),
                 ft.ResponsiveRow(spacing=20, run_spacing=10, controls=cert_cards),
             ],
@@ -749,9 +849,9 @@ def main(page: ft.Page):
                     controls=[
                         ft.Column([
                             ft.Text("GITHUB EVIDENCE & DOCUMENTATION", size=28, weight=ft.FontWeight.BOLD, color=PRIMARY_BLUE),
-                            ft.Text("Verifiable individual contribution records for the MechTek project.", size=15, color=TEXT_GREY),
+                            ft.Text("Verifiable individual contribution records for the Mechanical Engineering project.", size=15, color=TEXT_GREY),
                         ]),
-                        ft.IconButton(icon=ft.Icons.CODE, icon_color=PRIMARY_BLUE, tooltip="GitHub Evidence", url="https://github.com/mweutotalucky-prog")
+                        ft.IconButton(icon=ft.Icons.CODE, icon_color=PRIMARY_BLUE, tooltip="GitHub Evidence", url="https://github.com/mubita-bravo")
                     ]
                 ),
                 ft.ResponsiveRow(
@@ -762,7 +862,7 @@ def main(page: ft.Page):
                             col={"sm": 12, "md": 4},
                             content=create_info_card(
                                 "Commit History",
-                                "Screenshots showing commits authored by Mweutota N Lukas for the MechTek mobile application development.",
+                                "Screenshots showing commits authored by Mubita Bravo for the Mechanical Engineering application development.",
                                 ft.Icons.COMMIT,
                             ),
                         ),
@@ -778,7 +878,7 @@ def main(page: ft.Page):
                             col={"sm": 12, "md": 4},
                             content=create_info_card(
                                 "Impact Summary",
-                                "My UI/UX development and Firebase integration contributions ensured a fully functional fault reporting and maintenance tracking system.",
+                                "My stress analysis, BOM cost engine, and data visualization contributions ensured a fully functional mechanical engineering application.",
                                 ft.Icons.INSIGHTS,
                             ),
                         ),
@@ -797,17 +897,17 @@ def main(page: ft.Page):
                             content=ft.Column(
                                 spacing=12,
                                 controls=[
-                                    ft.Row([ft.Icon(ft.Icons.CONSTRUCTION, color=PRIMARY_BLUE), ft.Text("MechTek-App", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE)]),
-                                    ft.Text("Fault reporting and maintenance tracking mobile application built with React Native and Firebase for engineering teams.", size=13, color=TEXT_GREY),
+                                    ft.Row([ft.Icon(ft.Icons.CONSTRUCTION, color=PRIMARY_BLUE), ft.Text("Mechanical-Engineering-App", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE)]),
+                                    ft.Text("Stress analysis and BOM cost engine application built with Python and Flet for engineering teams.", size=13, color=TEXT_GREY),
                                     ft.Row(wrap=True, spacing=5, controls=[
-                                        ft.Container(content=ft.Text("React Native", size=10, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=4, border_radius=4),
-                                        ft.Container(content=ft.Text("Firebase", size=10, color=BG_WHITE), bgcolor=ACCENT_TEAL, padding=4, border_radius=4),
-                                        ft.Container(content=ft.Text("Fault Reporting", size=10, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=4, border_radius=4),
+                                        ft.Container(content=ft.Text("Python", size=10, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=4, border_radius=4),
+                                        ft.Container(content=ft.Text("Flet", size=10, color=BG_WHITE), bgcolor=ACCENT_TEAL, padding=4, border_radius=4),
+                                        ft.Container(content=ft.Text("Stress Analysis", size=10, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=4, border_radius=4),
                                     ]),
                                     ft.Divider(color=BORDER_COLOR),
                                     ft.Row(alignment=ft.MainAxisAlignment.SPACE_BETWEEN, controls=[
                                         ft.Text("Active Development", size=11, color=SUBTEXT_GREY),
-                                        ft.TextButton("View Repository", style=ft.ButtonStyle(color=ACCENT_TEAL), url="https://github.com/mweutotalucky-prog")
+                                        ft.TextButton("View Repository", style=ft.ButtonStyle(color=ACCENT_TEAL), url="https://github.com/mubita-bravo")
                                     ])
                                 ]
                             )
@@ -859,8 +959,8 @@ def main(page: ft.Page):
         border_color=PRIMARY_BLUE,
         focused_border_color=ACCENT_TEAL,
         options=[
-            ft.dropdown.Option("MechTek Project Inquiry"),
-            ft.dropdown.Option("Mining Engineering Collaboration"),
+            ft.dropdown.Option("Mechanical Engineering App Inquiry"),
+            ft.dropdown.Option("Engineering Collaboration"),
             ft.dropdown.Option("Software Development Project"),
             ft.dropdown.Option("Internship/Job Opportunity"),
             ft.dropdown.Option("Technical Question"),
@@ -878,7 +978,7 @@ def main(page: ft.Page):
         text_style=ft.TextStyle(color=DEEP_SLATE)
     )
     consent_checkbox = ft.Checkbox(
-        label="I consent to having Mweutota N Lukas store my submitted information for the purpose of responding to my inquiry.",
+        label="I consent to having Mubita Bravo store my submitted information for the purpose of responding to my inquiry.",
         fill_color=PRIMARY_BLUE,
         check_color=BG_WHITE,
         value=False
@@ -953,7 +1053,7 @@ def main(page: ft.Page):
         bgcolor=BG_WHITE,
         padding=40,
         content=ft.Column([
-            create_section_header("GET IN TOUCH", "Collaborate on mining engineering projects, MechTek development, or research opportunities."),
+            create_section_header("GET IN TOUCH", "Collaborate on mechanical engineering projects, software development, or research opportunities."),
             ft.ResponsiveRow(
                 spacing=30,
                 controls=[
@@ -961,12 +1061,12 @@ def main(page: ft.Page):
                         col={"sm": 12, "md": 5},
                         spacing=20,
                         controls=[
-                            ft.Text("Available for mining engineering consultations, software development collaborations, and research opportunities in mine safety and operational productivity.", color=TEXT_GREY, size=15),
+                            ft.Text("Available for mechanical engineering consultations, software development collaborations, and research opportunities in engineering applications.", color=TEXT_GREY, size=15),
                             ft.Divider(color=BORDER_COLOR),
                             ft.Text("📍 Namibia (UNAM Ongwediva Engineering Campus)", color=DEEP_SLATE, weight=ft.FontWeight.W_500, size=14),
-                            ft.Text("✉️ lukasmweutota02@gmail.com", color=DEEP_SLATE, weight=ft.FontWeight.W_500, size=14),
-                            ft.Text("📱 +264 81 784 8256", color=DEEP_SLATE, weight=ft.FontWeight.W_500, size=14),
-                            ft.Text("🐙 mweutotalucky-prog", color=DEEP_SLATE, weight=ft.FontWeight.W_500, size=14),
+                            ft.Text("✉️ mubita.bravo@email.com", color=DEEP_SLATE, weight=ft.FontWeight.W_500, size=14),
+                            ft.Text("📱 +264 81 234 5678", color=DEEP_SLATE, weight=ft.FontWeight.W_500, size=14),
+                            ft.Text("🐙 mubita-bravo", color=DEEP_SLATE, weight=ft.FontWeight.W_500, size=14),
                             ft.Text("⏱ Response time: 24-48 hours", color=TEXT_GREY, size=13),
                             ft.Card(
                                 elevation=2,
@@ -993,7 +1093,7 @@ def main(page: ft.Page):
                         content=ft.Column(
                             spacing=20,
                             controls=[
-                                ft.Text("Send a Message About MechTek or Collaboration", size=18, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
+                                ft.Text("Send a Message About Engineering or Collaboration", size=18, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
                                 name_field,
                                 email_field,
                                 subject_field,
@@ -1071,7 +1171,7 @@ def main(page: ft.Page):
             controls=[
                 ft.Row([
                     ft.Container(width=12, height=12, bgcolor=BG_WHITE, border_radius=6),
-                    ft.Text("MWEUTOTA N LUKAS", weight=ft.FontWeight.BOLD, size=16, color=BG_WHITE, style=ft.TextStyle(letter_spacing=1.1))
+                    ft.Text("MUBITA BRAVO", weight=ft.FontWeight.BOLD, size=16, color=BG_WHITE, style=ft.TextStyle(letter_spacing=1.1))
                 ], spacing=10),
                 ft.Row([
                     make_nav_button("Overview", "overview"),
