@@ -42,14 +42,15 @@ def main(page: ft.Page):
 
     # Image mapping based on available assets
     IMAGES = {
-        "profile": "/images/Profile.jpeg",
-        "matlab_onramp": "/images/MATLAB Onramp.jpeg",
-        "simulink_onramp": "/images/Simulink Onramp.jpeg",
-        "machine_learning": "/images/Machine Learning Onramp.jpeg",
-        "reinforcement_learning": "/images/Reinforcement Learning Onramp.jpeg",
-        "calculations_vectors": "/images/Calculations with Vectors and Matrices.jpeg",
-        "explore_data": "/images/Explore Data with MATLAB Plots.jpeg",
-        "make_matrices": "/images/Make and Manipulate Matrices.jpeg",
+        "profile": "/images/profile.jpg",
+        "matlab_onramp": "/images/matlabOnramp.png",
+        "machine_learning": "/images/machineLearning.png",
+        "calculation_vectors": "/images/CalculationwithVectors.png",
+        "explore_data": "/images/ExploreData.png",
+        "finite_element": "/images/FiniteElement.png",
+        "how_and_why": "/images/HowandWhy.png",
+        "simulink_onramp": "/images/simulinkOnramp.png",
+        "matlab_extended": "/images/cert_matlab_onramp.png",
     }
 
     # Global variable to track active dialog
@@ -336,7 +337,7 @@ def main(page: ft.Page):
                             content=create_info_card(
                                 "Code Reviews & Bug Fixes",
                                 "Reviewed 3 pull requests from teammates, left inline comments, and fixed the unit-conversion bug (N·m → kN·m) in the torque module.",
-                                ft.Icons.CODE,  # Fixed: Changed from CODE_REVIEW to CODE
+                                ft.Icons.CODE,
                             ),
                         ),
                     ],
@@ -738,7 +739,7 @@ def main(page: ft.Page):
                             border_radius=8,
                             border=get_uniform_border(1, BORDER_COLOR),
                             content=ft.Column([
-                                ft.Icon(ft.Icons.CODE, color=PRIMARY_BLUE, size=28),  # Fixed: Changed from REVIEW to CODE
+                                ft.Icon(ft.Icons.CODE, color=PRIMARY_BLUE, size=28),
                                 ft.Text("Code Review & Bug Fixes", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
                                 ft.Text("Reviewed 3 pull requests from teammates, left inline comments, and fixed the unit-conversion bug (N·m → kN·m) in the torque module.", color=TEXT_GREY, size=13),
                                 ft.Text("• Code review expertise", size=12, color=TEXT_GREY),
@@ -754,12 +755,13 @@ def main(page: ft.Page):
     # 8. MATLAB Achievement Hub Section
     certificate_data = [
         {"title": "MATLAB Onramp", "image": IMAGES["matlab_onramp"]},
-        {"title": "Simulink Onramp", "image": IMAGES["simulink_onramp"]},
         {"title": "Machine Learning Onramp", "image": IMAGES["machine_learning"]},
-        {"title": "Reinforcement Learning Onramp", "image": IMAGES["reinforcement_learning"]},
-        {"title": "Calculations with Vectors and Matrices", "image": IMAGES["calculations_vectors"]},
-        {"title": "Explore Data with MATLAB Plots", "image": IMAGES["explore_data"]},
-        {"title": "Make and Manipulate Matrices", "image": IMAGES["make_matrices"]},
+        {"title": "Calculation with Vectors", "image": IMAGES["calculation_vectors"]},
+        {"title": "Explore Data", "image": IMAGES["explore_data"]},
+        {"title": "Finite Element", "image": IMAGES["finite_element"]},
+        {"title": "How and Why", "image": IMAGES["how_and_why"]},
+        {"title": "Simulink Onramp", "image": IMAGES["simulink_onramp"]},
+        {"title": "MATLAB Onramp (Extended)", "image": IMAGES["matlab_extended"]},
     ]
 
     cert_cards = []
@@ -829,7 +831,7 @@ def main(page: ft.Page):
         content=ft.Column(
             spacing=20,
             controls=[
-                create_section_header("MATLAB ACHIEVEMENT HUB", "Proof of completion for MATLAB and Simulink courses."),
+                create_section_header("MATLAB ACHIEVEMENT HUB", "8 MathWorks Learning Center courses completed."),
                 ft.Text("Click any certificate to zoom in and inspect the completion proof clearly.", size=13, color=SUBTEXT_GREY),
                 ft.ResponsiveRow(spacing=20, run_spacing=10, controls=cert_cards),
             ],
@@ -862,7 +864,7 @@ def main(page: ft.Page):
                             col={"sm": 12, "md": 4},
                             content=create_info_card(
                                 "Commit History",
-                                "Screenshots showing commits authored by Mubita Bravo for the Mechanical Engineering application development.",
+                                "5 commits: Beam stress calculator, torque unit conversion fix, BOM recursive parser, matplotlib chart, pytest unit tests.",
                                 ft.Icons.COMMIT,
                             ),
                         ),
@@ -870,7 +872,7 @@ def main(page: ft.Page):
                             col={"sm": 12, "md": 4},
                             content=create_info_card(
                                 "Pull Request Logs",
-                                "Document code reviews performed, merge approvals, and repository management activities for the project team.",
+                                "5 PRs: Feature stress analysis UI, Fix torque unit conversion bug, Review teammate chart module, Feature BOM recursive parser, Review civil module data export.",
                                 ft.Icons.MERGE,
                             ),
                         ),
@@ -878,7 +880,7 @@ def main(page: ft.Page):
                             col={"sm": 12, "md": 4},
                             content=create_info_card(
                                 "Impact Summary",
-                                "My stress analysis, BOM cost engine, and data visualization contributions ensured a fully functional mechanical engineering application.",
+                                "My contributions to the stress-analysis module, BOM cost engine, and code reviews ensured successful project delivery.",
                                 ft.Icons.INSIGHTS,
                             ),
                         ),
@@ -898,15 +900,15 @@ def main(page: ft.Page):
                                 spacing=12,
                                 controls=[
                                     ft.Row([ft.Icon(ft.Icons.CONSTRUCTION, color=PRIMARY_BLUE), ft.Text("Mechanical-Engineering-App", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE)]),
-                                    ft.Text("Stress analysis and BOM cost engine application built with Python and Flet for engineering teams.", size=13, color=TEXT_GREY),
+                                    ft.Text("Mechanical Engineering application with stress analysis, BOM cost engine, and data visualization features.", size=13, color=TEXT_GREY),
                                     ft.Row(wrap=True, spacing=5, controls=[
                                         ft.Container(content=ft.Text("Python", size=10, color=BG_WHITE), bgcolor=PRIMARY_BLUE, padding=4, border_radius=4),
                                         ft.Container(content=ft.Text("Flet", size=10, color=BG_WHITE), bgcolor=ACCENT_TEAL, padding=4, border_radius=4),
-                                        ft.Container(content=ft.Text("Stress Analysis", size=10, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=4, border_radius=4),
+                                        ft.Container(content=ft.Text("MATLAB", size=10, color=DEEP_SLATE), bgcolor=LIGHT_BG, padding=4, border_radius=4),
                                     ]),
                                     ft.Divider(color=BORDER_COLOR),
                                     ft.Row(alignment=ft.MainAxisAlignment.SPACE_BETWEEN, controls=[
-                                        ft.Text("Active Development", size=11, color=SUBTEXT_GREY),
+                                        ft.Text("20 Member Team", size=11, color=SUBTEXT_GREY),
                                         ft.TextButton("View Repository", style=ft.ButtonStyle(color=ACCENT_TEAL), url="https://github.com/mubita-bravo")
                                     ])
                                 ]
