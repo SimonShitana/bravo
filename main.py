@@ -17,7 +17,7 @@ def main(page: ft.Page):
     page.scroll = None
 
     # =========================================================
-    # MODERN MINING ENGINEERING PALETTE (Blue/Teal/Slate)
+    # MODERN MECHANICAL ENGINEERING PALETTE (Blue/Teal/Slate)
     # =========================================================
     PRIMARY_BLUE = "#1a5f7a"           # Deep Mining Blue
     ACCENT_TEAL = "#2c8c6e"            # Safety Green/Teal
@@ -336,7 +336,7 @@ def main(page: ft.Page):
                             content=create_info_card(
                                 "Code Reviews & Bug Fixes",
                                 "Reviewed 3 pull requests from teammates, left inline comments, and fixed the unit-conversion bug (N·m → kN·m) in the torque module.",
-                                ft.Icons.REVIEW,  # Fixed: Changed CODE_REVIEW to REVIEW
+                                ft.Icons.CODE,  # Fixed: Changed from CODE_REVIEW to CODE
                             ),
                         ),
                     ],
@@ -641,7 +641,7 @@ def main(page: ft.Page):
                 ),
                 # VIDEO SECTION - Embedded Video Player
                 ft.Container(
-                    padding=ft.Padding(0, 30, 0, 0),  # top=30, left=0, right=0, bottom=0
+                    padding=ft.Padding(0, 30, 0, 0),
                     content=ft.Column(
                         spacing=15,
                         controls=[
@@ -738,7 +738,7 @@ def main(page: ft.Page):
                             border_radius=8,
                             border=get_uniform_border(1, BORDER_COLOR),
                             content=ft.Column([
-                                ft.Icon(ft.Icons.REVIEW, color=PRIMARY_BLUE, size=28),  # Fixed: Changed CODE_REVIEW to REVIEW
+                                ft.Icon(ft.Icons.CODE, color=PRIMARY_BLUE, size=28),  # Fixed: Changed from REVIEW to CODE
                                 ft.Text("Code Review & Bug Fixes", size=16, weight=ft.FontWeight.BOLD, color=DEEP_SLATE),
                                 ft.Text("Reviewed 3 pull requests from teammates, left inline comments, and fixed the unit-conversion bug (N·m → kN·m) in the torque module.", color=TEXT_GREY, size=13),
                                 ft.Text("• Code review expertise", size=12, color=TEXT_GREY),
@@ -1208,7 +1208,7 @@ if __name__ == "__main__":
         # Get port from environment variable or use default
         port = int(os.environ.get("PORT", 8551))
         
-        # Run the Flet app in web mode - Updated to use run() instead of app()
+        # Run the Flet app in web mode
         ft.app(
             target=main,
             host="0.0.0.0",  # Bind to all interfaces
